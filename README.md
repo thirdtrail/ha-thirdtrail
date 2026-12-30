@@ -1,6 +1,6 @@
 # Thirdtrail Tides for Home Assistant
 
-<img src="custom_components/thirdtrail/brand/icon.png" alt="Thirdtrail" width="96">
+<img src="https://raw.githubusercontent.com/thirdtrail/ha-thirdtrail/main/custom_components/thirdtrail/brand/icon.png" alt="Thirdtrail" width="96">
 
 High and low tides for any coast in the world, including coasts with no tide station nearby. Pick a point on the map and you get sensors for the next high and low tide, their heights, and the height of the water now.
 
