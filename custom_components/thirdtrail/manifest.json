@@ -1,0 +1,14 @@
+{
+  "domain": "thirdtrail",
+  "name": "Thirdtrail Tides",
+  "categories": ["weather_alerts.forecasts"],
+  "codeowners": ["@thirdtrail"],
+  "config_flow": true,
+  "connectivity": ["cloud"],
+  "documentation": "https://github.com/thirdtrail/ha-thirdtrail",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/thirdtrail/ha-thirdtrail/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

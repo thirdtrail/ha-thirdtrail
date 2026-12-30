@@ -1,0 +1,122 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Thirdtrail",
+        "description": "Sign up at thirdtrail.life and open your [API keys page]({keys_url}). Activate the free Tides plan there and create a key.\n\nTides are predictions from a computer model and leave out the effect of weather. They are for information only. Do not use them for navigation or for any decision where safety depends on them. [Read the safety notice]({safety_url}).",
+        "data": {
+          "api_key": "API key"
+        },
+        "data_description": {
+          "api_key": "A key for the Tides API. The free plan is enough."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Enter a new key",
+        "description": "Thirdtrail no longer accepts the key you set up. Create a new one for the Tides API on your [API keys page]({keys_url}) and enter it here.",
+        "data": {
+          "api_key": "API key"
+        },
+        "data_description": {
+          "api_key": "A key for the Tides API. The free plan is enough."
+        }
+      },
+      "reconfigure": {
+        "title": "Change the key",
+        "description": "Your places and their history stay as they are.",
+        "data": {
+          "api_key": "API key"
+        },
+        "data_description": {
+          "api_key": "A key for the Tides API. The free plan is enough."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Thirdtrail could not be reached. Try again in a few minutes.",
+      "invalid_auth": "Thirdtrail does not recognise this key. Check that you copied all of it.",
+      "wrong_product": "This key is for another Thirdtrail API. Create one for Tides."
+    },
+    "abort": {
+      "already_configured": "This key is already set up.",
+      "reauth_successful": "The new key works.",
+      "reconfigure_successful": "The new key works."
+    }
+  },
+  "config_subentries": {
+    "tide_location": {
+      "entry_type": "Tide location",
+      "initiate_flow": {
+        "user": "Add tide location",
+        "reconfigure": "Change tide location"
+      },
+      "step": {
+        "user": {
+          "title": "Add a tide location",
+          "description": "Move the pin to the water you want tides for. For information only, not for navigation. [Read the safety notice]({safety_url}).",
+          "data": {
+            "name": "Name",
+            "location": "Location",
+            "height_offset": "Height offset"
+          },
+          "data_description": {
+            "name": "What to call this place, such as the name of the beach.",
+            "location": "A point on the water. Predictions are best on open coasts. In estuaries, sounds and narrow harbours the times can be up to an hour out.",
+            "height_offset": "Heights are measured from mean sea level, so low tides are often negative. To match your local tide table, enter how far mean sea level is above its zero."
+          }
+        },
+        "reconfigure": {
+          "title": "Change this tide location",
+          "description": "If you move the pin, tides for the new place are downloaded again.",
+          "data": {
+            "name": "Name",
+            "location": "Location",
+            "height_offset": "Height offset"
+          },
+          "data_description": {
+            "name": "What to call this place, such as the name of the beach.",
+            "location": "A point on the water. Predictions are best on open coasts. In estuaries, sounds and narrow harbours the times can be up to an hour out.",
+            "height_offset": "Heights are measured from mean sea level, so low tides are often negative. To match your local tide table, enter how far mean sea level is above its zero."
+          }
+        }
+      },
+      "error": {
+        "cannot_connect": "Thirdtrail could not be reached. Try again in a few minutes.",
+        "invalid_auth": "Thirdtrail does not recognise this key. Check that you copied all of it.",
+        "wrong_product": "This key is for another Thirdtrail API. Create one for Tides.",
+        "inland": "There is no tide here because the point is inland. Move the pin onto the sea.",
+        "rate_limited": "Your plan's calls are used up for now. Wait a minute and try again. If that does not help, the daily limit resets at midnight UTC."
+      },
+      "abort": {
+        "already_configured": "You already have this location.",
+        "reconfigure_successful": "The location is updated."
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "next_high_tide": {
+        "name": "Next high tide"
+      },
+      "next_low_tide": {
+        "name": "Next low tide"
+      },
+      "next_high_tide_height": {
+        "name": "Next high tide height"
+      },
+      "next_low_tide_height": {
+        "name": "Next low tide height"
+      },
+      "tide_height": {
+        "name": "Tide height"
+      },
+      "tide": {
+        "name": "Tide",
+        "state": {
+          "rising": "Rising",
+          "falling": "Falling"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "entity": {
+    "sensor": {
+      "next_high_tide": {
+        "default": "mdi:waves-arrow-up"
+      },
+      "next_low_tide": {
+        "default": "mdi:waves"
+      },
+      "next_high_tide_height": {
+        "default": "mdi:waves-arrow-up"
+      },
+      "next_low_tide_height": {
+        "default": "mdi:waves"
+      },
+      "tide_height": {
+        "default": "mdi:waves"
+      },
+      "tide": {
+        "default": "mdi:swap-vertical",
+        "state": {
+          "rising": "mdi:arrow-up",
+          "falling": "mdi:arrow-down"
+        }
+      }
+    }
+  }
+}
