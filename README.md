@@ -1,6 +1,6 @@
 # Thirdtrail Tides for Home Assistant
 
-<img src="https://raw.githubusercontent.com/thirdtrail/ha-thirdtrail/main/custom_components/thirdtrail/brand/icon.png" alt="Thirdtrail" width="96">
+<img src="https://raw.githubusercontent.com/thirdtrail/ha-thirdtrail/main/images/logo.png" alt="Third Trail" width="320">
 
 High and low tides for any coast in the world, including coasts with no tide station nearby. Pick a point on the map and you get sensors for the next high and low tide, their heights, and the height of the water now.
 
@@ -26,9 +26,10 @@ Each place you add has six sensors:
 
 You need Home Assistant 2026.11 or later.
 
-1. Open the Marketplace in Home Assistant and add `https://github.com/thirdtrail/ha-thirdtrail` as a custom repository of the type Integration.
-2. Install **Thirdtrail Tides**.
-3. Start the setup:
+1. In Home Assistant, open **Settings > Marketplace**. On your first visit it asks you to accept the risks of community projects, which Home Assistant does not review. It may also ask you to connect a GitHub account.
+2. Choose **Add from link** and paste `https://github.com/thirdtrail/ha-thirdtrail`.
+3. Search for **Thirdtrail Tides**, open it and choose **Install**, then confirm.
+4. Setup opens by itself. If you close it, start it again here:
 
 [![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=thirdtrail)
 
@@ -55,7 +56,7 @@ Up an estuary, inside a sound or behind a narrow harbour entrance, use your loca
 
 ### Height offset
 
-Heights are measured from mean sea level, so low tides are often negative. Tide tables can start from a low-water level instead, as [NOAA's do](https://tidesandcurrents.noaa.gov/datum_options.html). To match yours, look up how far mean sea level is above the zero of that table and enter it as the height offset.
+Heights are measured from mean sea level, so low tides are often negative. Tide tables can start from a low-water level instead, as [NOAA's do](https://tidesandcurrents.noaa.gov/datum_options.html). To match yours, look up how far mean sea level is above the zero of that table and enter it as the height offset. The offset is always in metres, even if your sensors show feet (1 ft is 0.3048 m).
 
 ## Example: remind me before low tide
 

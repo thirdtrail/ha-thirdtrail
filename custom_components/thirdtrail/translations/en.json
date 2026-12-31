@@ -62,7 +62,7 @@
           "data_description": {
             "name": "What to call this place, such as the name of the beach.",
             "location": "A point on the water. Predictions are best on open coasts. In estuaries, sounds and narrow harbours the times can be up to an hour out.",
-            "height_offset": "Heights are measured from mean sea level, so low tides are often negative. To match your local tide table, enter how far mean sea level is above its zero."
+            "height_offset": "Heights are measured from mean sea level, so low tides are often negative. To match your local tide table, enter how far mean sea level is above its zero, in metres."
           }
         },
         "reconfigure": {
@@ -76,7 +76,7 @@
           "data_description": {
             "name": "What to call this place, such as the name of the beach.",
             "location": "A point on the water. Predictions are best on open coasts. In estuaries, sounds and narrow harbours the times can be up to an hour out.",
-            "height_offset": "Heights are measured from mean sea level, so low tides are often negative. To match your local tide table, enter how far mean sea level is above its zero."
+            "height_offset": "Heights are measured from mean sea level, so low tides are often negative. To match your local tide table, enter how far mean sea level is above its zero, in metres."
           }
         }
       },
